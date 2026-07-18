@@ -669,7 +669,6 @@ class JarvisLive:
             return False
         return any(x in folded for x in (
             "jarvis'i kapat", "jarvisi kapat", "jarvis kapat",
-            "apeiron'u kapat", "apeironu kapat", "apeyronu kapat",
             "asistanı kapat", "asistani kapat",
             "jarvis'ten çık", "jarvisten çık", "jarvisten cik",
             "asistandan çık", "asistandan cik", "exit jarvis", "close jarvis",
