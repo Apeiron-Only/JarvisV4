@@ -1,0 +1,64 @@
+{
+  "identity": {
+    "language": {
+      "value": "Turkish",
+      "updated": "2026-07-06"
+    },
+    "name": {
+      "value": "Apeiron",
+      "updated": "2026-07-18"
+    },
+    "spoken_name": {
+      "value": "Apeyron",
+      "updated": "2026-07-18"
+    }
+  },
+  "preferences": {
+    "interaction_style": {
+      "value": "Do not mention news headlines. Greeting should be Turkish only: Ho? geldin Apeiron efendim. Nas?ls?n, bug?n neler yapal?m?",
+      "updated": "2026-07-18"
+    },
+    "greeting_style": {
+      "value": "Apeyron, ho? geldin. Nas?ls?n? Bug?n neler yapal?m? | Do not mention news headlines.",
+      "updated": "2026-07-18"
+    },
+    "startup_briefing": {
+      "value": "A??l??ta haber verme. Sadece T?rk?e kar??la: Ho? geldin Apeyron efendim, nas?ls?n, bug?n neler yapal?m?",
+      "updated": "2026-07-18"
+    },
+    "no_startup_news": {
+      "value": "Do not mention news at startup. Do not call web_search/news during startup briefing.",
+      "updated": "2026-07-17"
+    },
+    "address_name": {
+      "value": "Bana yaz?da Apeiron, konu?urken Apeyron diye hitap et. Aypeyron deme.",
+      "updated": "2026-07-18"
+    },
+    "name_pronunciation": {
+      "value": "G?r?nen isim Apeiron; sesli hitapta Aypeyron deme, Apeyron diye telaffuz et.",
+      "updated": "2026-07-18"
+    },
+    "respond_language": {
+      "value": "respond only when turkish is spoken",
+      "updated": "2026-07-18"
+    }
+  },
+  "projects": {
+    "custom_command_mapping": {
+      "value": "When user says 'Minecraft aç' or 'Minecraft\\'ta Aç', open the 'Archy' program.",
+      "updated": "2026-07-17"
+    }
+  },
+  "relationships": {},
+  "wishes": {},
+  "notes": {
+    "program_name_correction": {
+      "value": "Correct spelling is 'Archy' (with 'y').",
+      "updated": "2026-07-17"
+    },
+    "execution_control_rules": {
+      "value": "Execute 'open' command only once. Do not reopen automatically. Execute 'close [program]' to close only specified program. 'Tüm programları kapat' means close all active programs except Jarvis.",
+      "updated": "2026-07-17"
+    }
+  }
+}
